@@ -1,0 +1,14 @@
+# Root: keep secrets and local env files out of Git (covers the whole repo)
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# Common credential / key filenames
+*.pem
+*.key
+secrets.json
+credentials.json
+*-credentials.json
+service-account*.json
+google-credentials.json
